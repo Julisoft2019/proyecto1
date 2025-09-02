@@ -1,0 +1,109 @@
+/* Styles for AI Tattoo Generator Plugin */
+
+/* --- Main App Container --- */
+#tattoo-generator-app, #tattoo-gallery-container {
+    font-family: sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+h2 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* --- Form --- */
+#tattoo-generator-form textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+#tattoo-generator-form input[type="submit"] {
+    background-color: #0073aa;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#tattoo-generator-form input[type="submit"]:hover {
+    background-color: #005a87;
+}
+
+#tattoo-generator-form input[type="submit"]:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* --- Result & Gallery --- */
+#tattoo-result-container, .try-on-result {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#tattoo-result-container img, .try-on-result img {
+    max-width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-item {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.gallery-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.gallery-item .prompt-text {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* --- Try-On Form --- */
+.gallery-item .try-on-btn, .gallery-item .upload-try-on-btn {
+    background-color: #2271b1;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.gallery-item .try-on-form {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.gallery-item .body-photo-input {
+    width: 100%;
+    margin-bottom: 10px;
+}
